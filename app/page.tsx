@@ -242,6 +242,7 @@ function ProjectLogo({
         alt={`${name} logo`}
         draggable={false}
         fill
+        unoptimized
         sizes="32px"
         className={`object-contain ${logoClassName ?? ""}`}
       />
@@ -256,6 +257,7 @@ function ProjectLogo({
           draggable={false}
           fill
           sizes="32px"
+          unoptimized
           className={`block object-contain dark:hidden ${logoClassName ?? ""}`}
         />
         <Image
@@ -263,6 +265,7 @@ function ProjectLogo({
           alt=""
           draggable={false}
           fill
+          unoptimized
           sizes="32px"
           className={`hidden object-contain dark:block ${logoClassName ?? ""}`}
         />
@@ -546,8 +549,9 @@ export default function Page() {
                   alt=""
                   draggable={false}
                   fill
+                  unoptimized
                   sizes="24px"
-                  className="hidden scale-[1.9] object-contain dark:block"
+                  className="hidden scale-[1.7] object-contain dark:block"
                 />
               </Avatar>
             </span>{" "}
@@ -579,6 +583,7 @@ export default function Page() {
                   alt="WinSpotlight logo"
                   draggable={false}
                   fill
+                  unoptimized
                   sizes="24px"
                   className="scale-110 object-contain"
                 />
